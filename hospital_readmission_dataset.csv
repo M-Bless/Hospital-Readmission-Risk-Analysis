@@ -1,0 +1,501 @@
+patient_id,age,gender,diagnosis,length_of_stay,previous_admissions,glucose_level,blood_pressure,bmi,discharge_type,readmitted
+1,69,Female,Heart Disease,10,2,141.8,116.9,32.4,Referred,1
+2,32,Female,Asthma,9,0,106.2,132.9,28.8,Self-discharge,0
+3,89,Male,Kidney Disease,1,0,70.3,137.0,27.7,Referred,0
+4,78,Male,Heart Disease,10,3,157.7,107.8,22.5,Self-discharge,1
+5,38,Male,Heart Disease,3,1,154.3,146.7,36.4,Home,0
+6,41,Female,Diabetes,8,2,59.5,104.0,27.0,Home,0
+7,20,Female,Hypertension,6,4,103.1,132.1,38.4,Self-discharge,0
+8,39,Male,Hypertension,5,4,102.0,124.6,36.6,Referred,0
+9,70,Male,Kidney Disease,5,0,169.2,120.8,18.1,Self-discharge,1
+10,19,Female,Hypertension,6,3,117.0,158.2,23.7,Referred,0
+11,47,Female,Asthma,7,3,75.1,115.5,21.8,Home,0
+12,55,Male,Hypertension,1,4,146.5,115.2,26.8,Referred,1
+13,19,Male,Kidney Disease,9,2,83.1,140.0,27.9,Self-discharge,0
+14,81,Female,Hypertension,3,1,112.2,131.4,28.1,Self-discharge,0
+15,77,Male,Asthma,4,2,96.9,139.2,32.3,Home,0
+16,38,Male,Diabetes,10,5,103.2,121.8,34.5,Referred,0
+17,50,Male,Kidney Disease,1,5,148.1,124.8,31.8,Referred,1
+18,75,Female,Diabetes,13,1,165.6,148.5,24.2,Referred,1
+19,39,Female,Diabetes,11,4,81.8,107.5,23.1,Home,1
+20,66,Female,Diabetes,10,1,138.8,118.5,27.0,Referred,0
+21,76,Female,Heart Disease,3,3,98.0,132.0,29.1,Self-discharge,1
+22,59,Female,Heart Disease,2,5,98.9,117.1,26.1,Referred,0
+23,77,Female,Diabetes,2,0,134.7,111.4,20.3,Home,0
+24,32,Female,Kidney Disease,14,0,89.2,129.3,30.4,Referred,0
+25,79,Male,Asthma,1,4,134.1,140.0,25.0,Referred,1
+26,79,Male,Asthma,8,3,141.9,117.9,24.9,Self-discharge,1
+27,64,Male,Hypertension,3,2,107.0,117.5,26.7,Referred,0
+28,79,Male,Kidney Disease,3,3,159.8,110.3,25.8,Self-discharge,1
+29,68,Male,Heart Disease,6,0,81.8,115.6,25.2,Self-discharge,0
+30,72,Male,Diabetes,13,0,160.4,136.3,20.6,Home,1
+31,81,Male,Hypertension,8,5,61.7,121.2,26.4,Self-discharge,1
+32,20,Female,Asthma,13,3,201.0,107.9,30.5,Self-discharge,1
+33,68,Female,Heart Disease,9,3,107.8,123.9,28.3,Home,1
+34,24,Male,Heart Disease,9,0,85.1,135.8,31.7,Self-discharge,0
+35,38,Male,Diabetes,4,2,113.0,111.6,23.4,Home,0
+36,56,Female,Asthma,14,4,88.6,100.1,20.6,Referred,1
+37,35,Male,Kidney Disease,5,4,131.6,152.9,25.8,Home,0
+38,21,Male,Heart Disease,2,3,161.0,99.3,23.9,Self-discharge,1
+39,77,Female,Diabetes,11,4,90.2,114.6,24.4,Home,1
+40,31,Male,Kidney Disease,9,0,137.4,123.5,28.1,Self-discharge,0
+41,26,Female,Asthma,8,0,74.0,115.9,24.5,Referred,0
+42,70,Male,Heart Disease,3,3,151.0,118.9,20.7,Home,1
+43,19,Female,Kidney Disease,11,3,132.5,128.7,24.2,Referred,1
+44,77,Female,Kidney Disease,12,5,152.3,84.1,28.7,Self-discharge,1
+45,88,Female,Kidney Disease,13,3,116.3,101.0,30.4,Self-discharge,1
+46,61,Male,Heart Disease,9,2,106.9,120.7,30.3,Referred,0
+47,25,Female,Heart Disease,3,4,144.5,113.9,29.1,Home,1
+48,64,Male,Hypertension,9,3,80.8,121.9,26.2,Home,0
+49,52,Male,Asthma,2,1,67.7,123.4,29.0,Self-discharge,0
+50,53,Male,Diabetes,12,5,119.9,88.3,26.8,Referred,1
+51,67,Male,Kidney Disease,10,1,108.3,139.1,27.6,Referred,0
+52,21,Female,Hypertension,9,0,136.6,112.5,22.3,Home,0
+53,19,Female,Diabetes,8,4,152.7,107.0,27.2,Home,1
+54,23,Male,Hypertension,9,3,136.0,123.1,28.9,Home,0
+55,71,Male,Heart Disease,5,1,150.4,121.6,28.7,Referred,1
+56,21,Female,Kidney Disease,11,4,129.6,138.0,20.6,Home,1
+57,71,Male,Diabetes,11,0,134.8,124.1,27.5,Home,1
+58,80,Female,Diabetes,2,2,116.5,137.4,19.8,Self-discharge,0
+59,35,Male,Diabetes,8,5,134.0,105.9,27.9,Home,0
+60,61,Male,Diabetes,12,4,125.0,122.1,23.5,Home,1
+61,51,Female,Diabetes,6,4,129.8,103.3,35.5,Referred,0
+62,79,Male,Hypertension,8,2,115.0,121.5,27.6,Referred,0
+63,31,Female,Kidney Disease,11,4,144.3,118.3,31.0,Self-discharge,1
+64,65,Male,Heart Disease,5,0,98.7,117.6,37.6,Home,0
+65,32,Male,Heart Disease,10,0,119.4,117.8,22.9,Self-discharge,0
+66,89,Male,Heart Disease,2,2,159.4,131.0,29.2,Referred,1
+67,79,Female,Heart Disease,6,5,91.5,95.9,21.1,Self-discharge,1
+68,57,Male,Hypertension,5,3,55.1,106.5,28.7,Referred,0
+69,70,Male,Asthma,12,1,131.0,119.4,35.8,Self-discharge,1
+70,41,Male,Kidney Disease,13,3,112.3,102.3,23.9,Self-discharge,1
+71,43,Male,Diabetes,12,4,150.3,120.7,22.6,Home,1
+72,77,Female,Asthma,5,1,116.1,119.2,26.5,Self-discharge,0
+73,58,Female,Heart Disease,13,2,101.9,98.9,37.2,Home,0
+74,46,Male,Asthma,1,2,117.7,98.2,30.9,Home,0
+75,32,Female,Kidney Disease,2,5,152.8,80.6,22.5,Home,1
+76,62,Male,Diabetes,8,1,137.3,101.7,34.3,Home,0
+77,82,Male,Diabetes,13,0,47.0,120.2,18.7,Self-discharge,1
+78,88,Male,Kidney Disease,14,1,125.6,122.3,37.7,Referred,1
+79,26,Female,Kidney Disease,13,4,127.1,123.0,31.3,Referred,1
+80,18,Female,Heart Disease,3,0,119.5,108.3,35.8,Referred,0
+81,25,Female,Diabetes,10,2,101.7,119.7,18.8,Self-discharge,0
+82,80,Female,Asthma,3,1,155.8,126.0,27.8,Home,1
+83,28,Female,Hypertension,8,3,157.3,101.0,26.3,Referred,1
+84,25,Female,Hypertension,8,5,53.9,121.8,22.0,Self-discharge,0
+85,52,Female,Kidney Disease,2,3,96.1,129.8,20.5,Home,0
+86,52,Female,Heart Disease,8,5,115.7,112.6,29.5,Referred,0
+87,50,Female,Hypertension,11,4,148.5,135.9,30.0,Home,1
+88,22,Male,Diabetes,13,3,121.0,113.0,33.5,Referred,1
+89,58,Female,Kidney Disease,13,1,99.5,107.1,24.5,Referred,0
+90,45,Female,Asthma,1,1,141.3,128.4,26.3,Referred,0
+91,24,Female,Kidney Disease,6,3,113.7,150.5,20.1,Home,0
+92,89,Female,Asthma,8,1,116.5,121.3,34.7,Self-discharge,0
+93,29,Female,Kidney Disease,3,4,119.2,129.5,27.3,Home,0
+94,51,Female,Kidney Disease,8,0,137.2,112.4,30.6,Referred,0
+95,50,Female,Kidney Disease,12,4,110.7,101.4,30.8,Home,1
+96,65,Female,Asthma,1,5,140.6,122.5,34.3,Self-discharge,1
+97,40,Female,Asthma,11,4,117.8,124.9,22.8,Home,1
+98,79,Female,Kidney Disease,11,5,88.0,114.6,30.5,Self-discharge,1
+99,54,Female,Hypertension,9,1,118.9,129.5,26.9,Self-discharge,0
+100,61,Male,Heart Disease,13,0,89.5,110.2,37.5,Home,0
+101,52,Male,Heart Disease,11,1,121.2,106.5,22.8,Referred,0
+102,82,Female,Heart Disease,13,2,144.9,135.9,32.9,Self-discharge,1
+103,64,Female,Asthma,9,1,87.8,136.0,28.8,Home,0
+104,20,Male,Asthma,5,5,130.9,110.5,28.5,Self-discharge,0
+105,18,Female,Hypertension,10,1,95.1,145.8,27.3,Referred,0
+106,22,Male,Heart Disease,4,1,126.1,115.7,33.7,Home,0
+107,31,Male,Heart Disease,11,0,145.8,121.3,28.3,Home,1
+108,44,Male,Kidney Disease,6,1,56.1,118.7,19.4,Home,0
+109,26,Male,Asthma,12,0,86.6,127.9,33.1,Referred,0
+110,32,Male,Heart Disease,7,3,108.9,124.1,32.2,Self-discharge,0
+111,59,Female,Hypertension,5,2,129.5,123.9,29.9,Home,0
+112,68,Male,Hypertension,11,0,115.0,104.7,21.4,Self-discharge,1
+113,80,Female,Heart Disease,13,5,118.6,94.7,22.1,Self-discharge,1
+114,69,Female,Asthma,10,3,181.3,137.1,17.6,Referred,1
+115,21,Male,Hypertension,9,0,83.6,111.8,29.3,Home,0
+116,40,Male,Kidney Disease,3,0,154.1,119.3,20.3,Self-discharge,0
+117,32,Female,Hypertension,7,2,109.5,124.9,18.4,Home,0
+118,60,Male,Diabetes,10,5,136.5,144.4,33.4,Home,0
+119,46,Male,Diabetes,10,4,183.9,122.4,30.8,Referred,1
+120,53,Female,Asthma,11,4,140.7,114.1,25.3,Home,1
+121,30,Female,Heart Disease,5,0,131.2,112.1,26.3,Home,0
+122,49,Male,Asthma,14,1,168.0,119.4,15.0,Self-discharge,1
+123,88,Female,Asthma,7,5,153.7,106.4,31.6,Referred,1
+124,76,Male,Asthma,2,3,96.0,120.4,23.5,Home,1
+125,45,Male,Asthma,4,1,128.8,119.2,28.7,Self-discharge,0
+126,83,Male,Kidney Disease,2,1,68.5,144.6,14.6,Referred,0
+127,59,Female,Kidney Disease,14,5,103.8,118.7,31.9,Referred,1
+128,62,Female,Hypertension,13,0,129.4,91.1,23.2,Self-discharge,0
+129,79,Female,Diabetes,13,0,101.9,160.1,20.1,Self-discharge,1
+130,74,Female,Asthma,12,0,128.2,134.4,25.3,Self-discharge,1
+131,23,Female,Hypertension,7,0,119.6,151.2,24.0,Self-discharge,0
+132,45,Male,Diabetes,2,4,136.1,102.6,32.4,Self-discharge,0
+133,45,Male,Heart Disease,13,0,107.3,116.7,24.9,Home,0
+134,61,Male,Kidney Disease,14,4,91.8,130.1,33.8,Home,1
+135,47,Male,Diabetes,11,4,164.3,128.0,28.7,Referred,1
+136,79,Female,Heart Disease,1,0,105.1,124.6,31.5,Home,0
+137,79,Male,Diabetes,9,2,139.8,87.0,27.0,Home,0
+138,18,Female,Kidney Disease,1,3,163.1,94.3,33.4,Home,1
+139,44,Male,Kidney Disease,8,1,124.9,142.8,21.2,Self-discharge,0
+140,79,Female,Hypertension,2,4,94.3,145.4,27.6,Referred,1
+141,20,Female,Asthma,12,5,114.6,118.4,25.0,Referred,1
+142,87,Male,Diabetes,8,5,150.5,140.9,34.0,Referred,1
+143,89,Male,Diabetes,13,3,126.2,104.7,34.5,Referred,1
+144,44,Male,Heart Disease,3,5,83.8,108.1,27.0,Home,0
+145,26,Male,Kidney Disease,6,2,137.9,103.5,20.5,Home,0
+146,79,Female,Diabetes,3,5,143.1,107.3,29.1,Self-discharge,1
+147,54,Male,Kidney Disease,14,1,109.3,130.8,18.7,Referred,0
+148,68,Male,Diabetes,7,1,138.3,107.1,35.1,Home,0
+149,61,Female,Hypertension,10,4,127.4,153.6,24.6,Home,0
+150,41,Male,Asthma,9,0,114.1,126.9,26.8,Self-discharge,0
+151,76,Male,Diabetes,2,2,81.2,136.3,23.6,Self-discharge,0
+152,49,Male,Kidney Disease,12,4,152.3,127.3,22.5,Self-discharge,1
+153,69,Male,Hypertension,12,2,142.8,138.2,30.7,Home,1
+154,79,Male,Diabetes,14,0,137.5,107.0,26.2,Home,1
+155,75,Female,Heart Disease,5,5,166.3,141.7,27.2,Self-discharge,1
+156,69,Male,Asthma,13,5,148.4,122.1,22.0,Referred,1
+157,29,Male,Diabetes,6,0,140.6,138.1,31.3,Self-discharge,0
+158,56,Male,Hypertension,4,4,53.6,98.4,31.8,Self-discharge,0
+159,19,Male,Heart Disease,4,0,155.9,122.7,26.0,Self-discharge,0
+160,20,Male,Hypertension,4,3,122.5,122.2,33.3,Self-discharge,0
+161,73,Female,Hypertension,2,1,129.4,110.7,26.5,Home,0
+162,76,Male,Heart Disease,4,4,129.6,124.7,30.9,Referred,1
+163,19,Female,Hypertension,11,2,143.2,143.1,18.9,Self-discharge,1
+164,19,Female,Heart Disease,1,3,153.7,109.6,28.8,Referred,1
+165,71,Male,Diabetes,12,4,139.0,134.4,25.6,Referred,1
+166,18,Male,Heart Disease,6,0,134.3,103.1,27.8,Referred,0
+167,36,Male,Heart Disease,1,0,126.9,151.6,27.6,Self-discharge,0
+168,19,Male,Asthma,10,0,19.5,131.8,27.6,Home,0
+169,70,Female,Heart Disease,6,0,111.4,145.9,30.1,Self-discharge,0
+170,61,Male,Heart Disease,1,2,91.8,130.1,24.2,Referred,0
+171,49,Male,Diabetes,6,3,156.3,125.9,29.8,Referred,1
+172,87,Male,Asthma,10,5,138.6,131.9,33.2,Home,1
+173,49,Male,Kidney Disease,8,1,106.3,118.0,19.9,Self-discharge,0
+174,85,Male,Diabetes,11,2,109.3,95.7,23.1,Referred,1
+175,72,Male,Diabetes,2,2,108.2,126.7,23.3,Home,0
+176,73,Female,Kidney Disease,2,5,107.6,108.7,21.5,Referred,1
+177,34,Female,Heart Disease,14,5,76.7,103.5,24.6,Home,1
+178,55,Male,Hypertension,13,1,70.2,129.5,32.2,Home,0
+179,41,Male,Asthma,12,1,120.9,115.8,34.2,Self-discharge,0
+180,86,Male,Hypertension,4,5,152.3,135.4,27.5,Referred,1
+181,87,Female,Kidney Disease,11,0,103.9,108.2,25.4,Self-discharge,1
+182,28,Male,Diabetes,3,2,129.1,112.9,31.0,Referred,0
+183,33,Female,Diabetes,4,4,142.0,137.3,15.2,Self-discharge,1
+184,76,Male,Asthma,13,1,90.2,124.2,21.7,Referred,1
+185,87,Male,Diabetes,12,1,119.4,97.8,15.4,Self-discharge,1
+186,20,Male,Diabetes,7,5,100.0,123.9,21.7,Home,0
+187,37,Male,Asthma,13,3,168.2,142.2,23.2,Referred,1
+188,76,Female,Asthma,11,4,166.9,112.8,34.4,Referred,1
+189,53,Female,Kidney Disease,1,4,90.2,129.0,13.2,Home,0
+190,36,Male,Diabetes,6,1,131.6,107.3,24.9,Self-discharge,0
+191,84,Male,Diabetes,3,0,152.0,117.9,30.1,Referred,1
+192,36,Female,Kidney Disease,11,3,145.4,136.3,29.1,Referred,1
+193,37,Female,Heart Disease,10,4,122.4,123.3,34.3,Self-discharge,0
+194,88,Female,Heart Disease,7,1,159.2,139.3,27.8,Home,1
+195,69,Female,Heart Disease,10,4,92.9,126.4,28.9,Self-discharge,1
+196,50,Male,Kidney Disease,2,3,110.9,153.3,17.8,Self-discharge,0
+197,57,Female,Diabetes,14,3,93.7,96.5,22.1,Self-discharge,1
+198,56,Male,Kidney Disease,2,2,143.5,116.7,18.1,Referred,0
+199,18,Female,Kidney Disease,13,5,102.5,103.7,29.9,Home,1
+200,28,Female,Heart Disease,4,5,114.9,104.8,28.7,Home,0
+201,74,Female,Hypertension,1,1,138.5,104.9,28.6,Self-discharge,0
+202,67,Female,Diabetes,3,3,140.9,122.5,22.6,Referred,1
+203,40,Female,Heart Disease,13,2,92.8,123.4,22.1,Self-discharge,0
+204,48,Male,Hypertension,9,2,151.7,126.4,28.0,Referred,0
+205,59,Male,Hypertension,7,4,133.7,103.2,23.7,Referred,0
+206,24,Female,Asthma,7,4,87.5,115.1,21.9,Referred,0
+207,33,Female,Diabetes,13,2,80.2,105.5,24.5,Referred,0
+208,77,Male,Hypertension,13,4,119.5,134.0,23.7,Home,1
+209,19,Female,Heart Disease,11,3,145.5,106.9,22.7,Referred,1
+210,18,Female,Asthma,4,0,146.3,116.8,20.9,Referred,0
+211,65,Male,Diabetes,2,3,130.7,128.4,29.2,Self-discharge,0
+212,29,Female,Kidney Disease,14,2,121.5,110.8,34.8,Self-discharge,0
+213,86,Female,Heart Disease,4,2,135.4,130.4,26.8,Home,0
+214,54,Male,Hypertension,6,3,94.3,143.9,28.1,Self-discharge,0
+215,49,Male,Hypertension,11,4,170.6,122.8,29.7,Referred,1
+216,26,Male,Heart Disease,11,4,170.2,133.5,28.8,Self-discharge,1
+217,36,Female,Hypertension,3,5,132.9,88.9,22.8,Home,0
+218,65,Male,Asthma,1,2,125.9,113.6,35.6,Self-discharge,0
+219,20,Male,Diabetes,14,1,107.7,122.8,23.2,Self-discharge,0
+220,37,Male,Asthma,12,5,135.9,104.2,30.2,Home,1
+221,41,Male,Hypertension,8,4,99.3,123.1,29.7,Home,0
+222,71,Male,Kidney Disease,12,3,53.3,135.9,17.2,Referred,1
+223,50,Male,Diabetes,13,4,38.6,91.8,25.2,Self-discharge,1
+224,41,Female,Diabetes,5,3,96.0,102.2,27.3,Referred,0
+225,89,Female,Heart Disease,5,5,124.7,122.8,27.7,Self-discharge,1
+226,53,Male,Heart Disease,11,2,130.0,126.9,28.5,Self-discharge,0
+227,55,Male,Kidney Disease,4,4,105.4,131.1,30.8,Referred,0
+228,42,Male,Diabetes,6,3,124.3,121.7,27.0,Self-discharge,0
+229,35,Female,Kidney Disease,3,2,111.8,126.9,28.8,Self-discharge,0
+230,83,Female,Heart Disease,9,1,90.0,133.6,26.8,Self-discharge,0
+231,71,Female,Heart Disease,5,3,118.4,113.8,21.9,Home,1
+232,52,Female,Diabetes,3,5,144.4,110.9,27.2,Referred,1
+233,78,Female,Asthma,11,1,91.4,117.5,30.7,Home,1
+234,58,Female,Hypertension,1,1,91.4,123.0,32.5,Referred,0
+235,50,Female,Heart Disease,10,0,87.9,110.1,29.7,Referred,0
+236,85,Female,Heart Disease,12,4,61.9,114.1,33.7,Self-discharge,1
+237,50,Female,Asthma,6,3,105.6,126.0,29.1,Referred,0
+238,31,Male,Asthma,2,1,141.4,122.4,31.3,Home,0
+239,38,Male,Kidney Disease,13,0,125.2,117.2,31.7,Home,0
+240,65,Male,Kidney Disease,3,5,114.9,93.9,25.9,Home,0
+241,37,Male,Hypertension,1,2,123.9,119.9,30.6,Referred,0
+242,25,Female,Hypertension,9,3,105.3,105.4,22.3,Home,0
+243,24,Female,Diabetes,8,1,61.6,134.7,28.7,Referred,0
+244,84,Male,Kidney Disease,12,4,143.5,115.4,29.9,Home,1
+245,34,Female,Heart Disease,2,0,152.1,105.1,32.3,Home,0
+246,50,Male,Kidney Disease,12,1,98.2,119.1,31.1,Referred,0
+247,65,Female,Heart Disease,11,4,115.5,139.1,32.3,Home,1
+248,76,Male,Asthma,8,1,112.9,129.5,26.5,Self-discharge,0
+249,39,Female,Kidney Disease,12,3,130.5,123.3,25.3,Referred,1
+250,47,Female,Asthma,14,3,170.7,100.1,25.6,Referred,1
+251,55,Male,Hypertension,9,3,154.8,144.3,28.3,Referred,1
+252,68,Female,Hypertension,1,5,108.7,110.7,18.0,Self-discharge,1
+253,71,Male,Diabetes,13,5,136.3,134.0,33.7,Referred,1
+254,25,Male,Kidney Disease,5,0,157.6,115.1,27.2,Home,0
+255,44,Male,Asthma,8,3,132.3,132.6,24.9,Home,0
+256,44,Male,Heart Disease,11,4,119.9,139.6,14.4,Home,1
+257,38,Female,Hypertension,14,1,133.4,129.7,26.8,Referred,0
+258,47,Female,Hypertension,2,2,98.9,131.3,26.0,Home,0
+259,45,Female,Heart Disease,4,4,103.3,118.5,22.5,Referred,0
+260,81,Male,Asthma,7,5,88.1,113.5,23.6,Home,1
+261,86,Female,Asthma,3,5,129.2,122.1,26.9,Self-discharge,1
+262,78,Male,Kidney Disease,13,4,116.1,114.9,24.1,Self-discharge,1
+263,65,Female,Kidney Disease,12,5,95.3,157.0,29.9,Self-discharge,1
+264,36,Female,Diabetes,5,3,115.1,105.1,23.3,Self-discharge,0
+265,21,Female,Hypertension,8,0,134.1,135.0,27.8,Referred,0
+266,52,Male,Kidney Disease,12,1,177.4,127.8,32.9,Home,1
+267,81,Female,Asthma,10,0,150.4,123.4,26.8,Self-discharge,1
+268,66,Female,Heart Disease,3,1,51.5,142.2,28.8,Referred,0
+269,34,Male,Asthma,4,1,127.2,124.5,28.5,Self-discharge,0
+270,61,Female,Hypertension,14,0,162.9,110.5,27.0,Self-discharge,1
+271,47,Male,Asthma,9,4,79.9,124.4,26.7,Referred,0
+272,63,Female,Diabetes,14,1,136.5,117.3,24.1,Referred,0
+273,23,Male,Hypertension,14,0,112.9,127.5,27.8,Home,0
+274,54,Male,Heart Disease,7,1,154.5,132.2,25.6,Home,0
+275,41,Female,Diabetes,1,2,132.1,107.1,34.7,Self-discharge,0
+276,63,Male,Hypertension,14,4,93.5,137.9,31.1,Self-discharge,1
+277,70,Male,Heart Disease,12,3,114.0,116.2,19.7,Home,1
+278,77,Male,Diabetes,4,1,115.7,126.7,20.0,Home,0
+279,80,Male,Diabetes,4,2,116.3,129.3,26.3,Referred,0
+280,49,Male,Hypertension,9,3,153.6,125.5,25.0,Home,1
+281,50,Male,Kidney Disease,6,3,94.7,118.4,26.1,Home,0
+282,84,Female,Diabetes,9,1,150.1,112.7,30.3,Self-discharge,1
+283,35,Male,Diabetes,12,0,110.9,116.0,28.6,Home,0
+284,42,Male,Heart Disease,6,1,126.7,143.5,28.5,Self-discharge,0
+285,71,Female,Asthma,6,2,122.2,107.0,34.2,Home,0
+286,75,Female,Hypertension,5,3,119.3,109.2,20.1,Referred,1
+287,84,Female,Hypertension,5,1,119.6,108.6,27.5,Home,0
+288,63,Female,Kidney Disease,2,0,163.7,122.0,24.1,Home,0
+289,41,Female,Kidney Disease,8,1,145.3,97.1,34.2,Home,0
+290,49,Female,Hypertension,8,4,109.1,99.7,16.0,Self-discharge,0
+291,64,Female,Kidney Disease,11,0,167.5,116.1,16.2,Referred,1
+292,40,Male,Heart Disease,13,2,128.2,100.7,28.5,Home,0
+293,83,Male,Hypertension,1,3,130.7,101.9,32.6,Self-discharge,1
+294,44,Female,Kidney Disease,8,1,94.9,100.8,30.9,Referred,0
+295,19,Male,Hypertension,5,0,105.1,107.3,23.0,Self-discharge,0
+296,34,Male,Asthma,2,4,99.3,131.0,34.5,Self-discharge,0
+297,50,Male,Diabetes,14,0,122.6,134.3,20.8,Referred,0
+298,26,Female,Hypertension,2,5,139.2,148.8,33.5,Home,0
+299,60,Female,Diabetes,14,4,131.0,148.2,21.5,Self-discharge,1
+300,65,Male,Kidney Disease,6,2,167.6,131.8,25.2,Self-discharge,0
+301,56,Female,Diabetes,11,3,93.4,135.4,30.2,Home,1
+302,59,Male,Hypertension,13,2,123.4,122.0,19.7,Home,0
+303,43,Male,Asthma,9,1,81.5,127.8,34.3,Referred,0
+304,67,Male,Kidney Disease,1,0,92.3,149.2,25.2,Referred,0
+305,42,Male,Hypertension,12,5,157.9,125.6,27.7,Referred,1
+306,41,Female,Kidney Disease,6,4,106.1,137.3,32.8,Home,0
+307,30,Female,Heart Disease,9,4,95.9,106.0,23.0,Self-discharge,0
+308,77,Female,Diabetes,8,0,56.1,110.0,32.3,Self-discharge,0
+309,24,Male,Heart Disease,11,5,95.6,124.7,35.2,Referred,1
+310,74,Female,Hypertension,6,0,113.8,122.2,23.7,Home,0
+311,53,Male,Asthma,3,1,79.3,110.7,33.8,Self-discharge,0
+312,62,Female,Kidney Disease,8,2,112.1,156.1,18.2,Referred,0
+313,37,Male,Diabetes,9,4,158.1,122.6,28.9,Self-discharge,1
+314,82,Male,Kidney Disease,1,1,98.8,113.4,20.9,Self-discharge,0
+315,25,Male,Hypertension,12,2,91.7,122.3,31.7,Home,0
+316,33,Female,Kidney Disease,9,1,86.3,120.4,31.3,Home,0
+317,31,Female,Diabetes,14,5,85.7,122.8,37.4,Self-discharge,1
+318,32,Female,Hypertension,6,4,136.1,96.1,34.1,Referred,0
+319,83,Female,Kidney Disease,6,0,121.5,139.4,26.2,Home,0
+320,49,Male,Asthma,12,0,148.7,140.2,21.6,Self-discharge,1
+321,80,Female,Hypertension,4,2,180.6,142.1,29.8,Home,1
+322,68,Female,Hypertension,1,3,65.1,124.9,26.7,Home,1
+323,42,Male,Asthma,10,5,131.4,129.9,34.8,Home,0
+324,75,Male,Heart Disease,8,2,86.4,107.0,16.2,Self-discharge,0
+325,80,Male,Diabetes,2,3,143.7,132.5,37.9,Referred,1
+326,79,Female,Heart Disease,12,1,111.8,123.8,29.7,Referred,1
+327,39,Male,Kidney Disease,1,5,120.8,113.1,22.9,Referred,0
+328,75,Male,Asthma,2,1,81.5,133.0,30.7,Home,0
+329,75,Male,Heart Disease,1,4,107.2,133.6,33.5,Self-discharge,1
+330,66,Female,Hypertension,1,5,122.7,120.9,27.6,Home,1
+331,69,Male,Kidney Disease,9,3,160.7,126.6,18.2,Referred,1
+332,59,Female,Kidney Disease,13,4,96.2,104.5,25.5,Referred,1
+333,87,Female,Heart Disease,14,0,103.5,138.6,32.2,Self-discharge,1
+334,32,Male,Heart Disease,1,3,148.3,106.5,29.5,Home,1
+335,71,Male,Asthma,13,2,94.2,109.4,26.2,Referred,1
+336,77,Female,Diabetes,4,0,154.3,120.9,33.5,Self-discharge,1
+337,25,Male,Heart Disease,10,0,119.7,136.7,30.7,Home,0
+338,70,Male,Heart Disease,6,2,129.1,136.7,31.1,Home,0
+339,77,Female,Hypertension,7,5,131.0,119.9,24.9,Referred,1
+340,22,Female,Kidney Disease,2,0,101.5,131.6,24.5,Referred,0
+341,85,Male,Diabetes,6,3,131.7,94.7,18.5,Home,1
+342,23,Female,Hypertension,7,4,96.8,109.2,25.7,Home,0
+343,64,Male,Asthma,10,0,104.9,109.5,31.7,Referred,0
+344,72,Male,Asthma,14,3,136.8,138.8,26.0,Home,1
+345,57,Male,Heart Disease,10,1,128.8,129.8,29.2,Referred,0
+346,69,Female,Heart Disease,2,3,117.8,122.8,32.6,Home,1
+347,33,Male,Asthma,2,4,82.2,124.2,28.9,Referred,0
+348,30,Male,Heart Disease,10,3,89.7,143.5,29.4,Self-discharge,0
+349,47,Male,Diabetes,7,2,128.3,117.4,20.2,Referred,0
+350,36,Female,Heart Disease,12,4,142.0,100.3,25.4,Referred,1
+351,34,Female,Kidney Disease,1,5,86.7,136.3,35.6,Self-discharge,0
+352,80,Female,Heart Disease,8,1,94.8,122.7,27.5,Home,0
+353,36,Female,Hypertension,11,2,124.0,134.3,36.5,Self-discharge,0
+354,75,Female,Diabetes,13,5,123.4,119.3,23.4,Referred,1
+355,72,Male,Hypertension,3,3,71.3,107.4,28.2,Home,1
+356,79,Female,Hypertension,11,4,124.8,126.0,25.1,Self-discharge,1
+357,40,Female,Kidney Disease,6,1,102.0,120.2,30.0,Home,0
+358,26,Female,Diabetes,9,2,169.2,122.8,31.5,Home,0
+359,29,Male,Diabetes,6,5,127.5,144.2,30.0,Self-discharge,0
+360,18,Female,Diabetes,9,5,132.6,103.5,32.2,Home,0
+361,75,Female,Diabetes,7,1,133.4,124.3,26.9,Self-discharge,0
+362,18,Male,Diabetes,9,3,83.6,107.7,26.0,Referred,0
+363,51,Female,Kidney Disease,2,1,178.3,81.1,18.2,Home,0
+364,65,Male,Heart Disease,12,5,71.3,119.3,30.2,Referred,1
+365,18,Male,Hypertension,8,0,143.9,120.5,27.9,Referred,0
+366,33,Male,Diabetes,8,2,138.6,129.4,26.7,Home,0
+367,78,Male,Heart Disease,2,1,105.7,116.7,26.0,Self-discharge,0
+368,81,Male,Heart Disease,12,5,140.0,97.7,26.8,Home,1
+369,80,Female,Hypertension,14,3,110.5,107.7,25.8,Referred,1
+370,86,Male,Kidney Disease,4,5,99.7,139.8,24.4,Referred,1
+371,39,Male,Asthma,14,3,134.1,107.5,28.2,Self-discharge,1
+372,84,Female,Asthma,11,1,89.8,143.7,29.4,Home,1
+373,43,Male,Heart Disease,7,3,113.3,135.7,23.1,Referred,0
+374,33,Female,Hypertension,11,4,102.2,115.2,25.0,Referred,1
+375,68,Female,Asthma,4,4,109.9,109.1,26.0,Referred,1
+376,74,Female,Heart Disease,4,4,133.0,135.7,27.0,Self-discharge,1
+377,46,Male,Kidney Disease,6,0,102.2,116.4,26.4,Referred,0
+378,86,Male,Asthma,10,1,114.2,96.8,30.3,Referred,0
+379,64,Male,Heart Disease,6,5,104.9,128.4,18.7,Home,0
+380,79,Female,Heart Disease,10,5,163.3,126.3,19.6,Home,1
+381,86,Male,Diabetes,3,0,130.3,137.1,28.0,Referred,0
+382,33,Male,Kidney Disease,9,3,126.6,125.2,24.0,Referred,0
+383,65,Male,Diabetes,12,0,140.5,111.8,31.4,Home,1
+384,56,Female,Hypertension,10,3,102.2,139.0,32.8,Self-discharge,0
+385,50,Female,Diabetes,14,3,145.8,140.5,28.2,Self-discharge,1
+386,40,Male,Diabetes,11,2,130.4,123.5,21.6,Self-discharge,0
+387,27,Male,Asthma,2,5,73.2,120.9,32.3,Self-discharge,0
+388,86,Male,Heart Disease,6,4,77.2,100.2,28.0,Self-discharge,1
+389,51,Male,Kidney Disease,12,3,102.8,110.9,19.6,Self-discharge,1
+390,69,Female,Diabetes,7,2,80.4,131.4,20.0,Self-discharge,0
+391,27,Female,Kidney Disease,12,5,112.9,111.6,34.6,Self-discharge,1
+392,36,Female,Diabetes,13,4,89.6,98.1,33.8,Home,1
+393,75,Female,Hypertension,9,3,117.1,172.4,14.4,Self-discharge,1
+394,18,Male,Diabetes,13,3,162.4,98.0,20.2,Self-discharge,1
+395,86,Male,Asthma,3,0,118.5,153.9,32.7,Self-discharge,0
+396,21,Male,Heart Disease,10,0,110.9,115.4,26.9,Referred,0
+397,33,Female,Hypertension,3,5,131.6,118.7,30.5,Home,0
+398,41,Male,Diabetes,7,4,99.1,109.9,26.7,Home,0
+399,19,Female,Kidney Disease,14,3,145.3,131.7,30.3,Home,1
+400,49,Female,Hypertension,4,5,134.9,98.4,27.0,Self-discharge,0
+401,41,Male,Hypertension,13,5,121.2,92.4,24.8,Self-discharge,1
+402,29,Male,Diabetes,8,1,124.6,144.2,32.3,Referred,0
+403,67,Male,Hypertension,13,0,181.3,107.9,28.0,Home,1
+404,52,Female,Kidney Disease,7,4,148.3,131.2,30.3,Self-discharge,1
+405,50,Male,Hypertension,5,3,186.0,103.7,27.8,Home,1
+406,50,Female,Kidney Disease,7,5,136.0,130.6,24.6,Referred,0
+407,78,Male,Diabetes,3,3,75.8,145.3,35.0,Referred,1
+408,68,Female,Heart Disease,12,1,112.1,112.1,28.8,Referred,1
+409,60,Female,Hypertension,2,4,69.0,91.0,25.2,Home,0
+410,29,Male,Heart Disease,6,5,135.8,145.3,33.4,Self-discharge,0
+411,84,Female,Kidney Disease,2,3,142.4,133.9,20.4,Self-discharge,1
+412,82,Female,Hypertension,3,0,93.4,112.9,38.2,Referred,0
+413,50,Male,Asthma,6,1,100.3,116.7,26.1,Self-discharge,0
+414,57,Female,Heart Disease,5,4,124.5,103.3,20.7,Referred,0
+415,60,Male,Hypertension,8,1,84.1,141.3,36.5,Home,0
+416,61,Female,Heart Disease,9,0,81.8,112.0,24.7,Referred,0
+417,46,Male,Hypertension,11,4,157.2,98.7,28.2,Home,1
+418,30,Male,Diabetes,3,1,123.4,123.2,30.6,Referred,0
+419,29,Female,Heart Disease,12,2,103.3,107.1,32.9,Self-discharge,0
+420,63,Female,Asthma,10,0,69.2,104.5,28.5,Self-discharge,0
+421,19,Female,Asthma,3,0,145.6,113.5,23.8,Referred,0
+422,52,Female,Kidney Disease,3,0,99.5,121.3,28.1,Self-discharge,0
+423,25,Female,Hypertension,13,2,175.8,99.3,24.9,Self-discharge,1
+424,43,Male,Heart Disease,13,2,145.8,140.8,28.2,Self-discharge,1
+425,51,Female,Kidney Disease,6,3,95.8,130.2,35.1,Home,0
+426,24,Male,Heart Disease,1,5,98.5,114.5,30.8,Self-discharge,0
+427,85,Male,Hypertension,7,1,171.7,106.4,28.0,Home,1
+428,75,Female,Asthma,12,3,117.5,118.7,30.7,Referred,1
+429,46,Male,Diabetes,1,1,104.6,133.5,31.1,Self-discharge,0
+430,53,Male,Asthma,14,5,120.8,131.2,21.6,Self-discharge,1
+431,38,Male,Kidney Disease,5,2,104.5,135.9,27.2,Self-discharge,0
+432,53,Male,Diabetes,10,5,127.2,112.8,39.8,Referred,0
+433,27,Female,Kidney Disease,13,2,117.7,76.1,33.1,Home,0
+434,41,Male,Hypertension,8,5,146.3,138.7,24.5,Home,1
+435,81,Female,Diabetes,4,3,108.3,117.5,24.0,Self-discharge,1
+436,66,Female,Kidney Disease,5,4,93.5,130.0,23.8,Referred,1
+437,53,Male,Hypertension,4,3,109.5,145.0,31.3,Referred,0
+438,41,Female,Asthma,12,1,109.3,156.5,35.0,Referred,0
+439,40,Female,Hypertension,12,3,117.7,110.3,29.9,Referred,1
+440,79,Female,Heart Disease,14,0,139.0,122.0,27.8,Referred,1
+441,54,Male,Hypertension,4,1,137.4,140.5,24.8,Home,0
+442,29,Female,Hypertension,12,5,156.0,107.3,28.6,Home,1
+443,72,Female,Heart Disease,8,1,95.7,111.3,22.9,Home,0
+444,30,Female,Kidney Disease,2,4,131.7,111.2,17.3,Self-discharge,0
+445,40,Male,Kidney Disease,1,2,141.8,119.6,35.2,Referred,0
+446,47,Female,Hypertension,3,5,99.8,116.7,22.0,Self-discharge,0
+447,34,Male,Heart Disease,9,1,113.8,111.1,25.4,Referred,0
+448,79,Male,Heart Disease,4,5,67.5,105.5,30.3,Home,1
+449,30,Male,Asthma,10,5,147.2,132.2,34.2,Self-discharge,1
+450,76,Male,Kidney Disease,5,5,113.5,140.1,28.3,Home,1
+451,36,Male,Diabetes,2,2,144.2,142.2,21.0,Referred,0
+452,66,Male,Kidney Disease,4,3,126.2,112.8,25.5,Referred,1
+453,29,Female,Kidney Disease,2,5,114.4,132.8,23.6,Referred,0
+454,78,Male,Asthma,2,0,72.2,123.5,26.8,Home,0
+455,36,Female,Diabetes,4,4,77.6,111.4,33.2,Referred,0
+456,26,Female,Asthma,6,2,42.2,131.0,14.3,Home,0
+457,88,Male,Diabetes,7,1,103.1,110.8,24.9,Self-discharge,0
+458,45,Female,Hypertension,10,2,188.3,114.4,24.6,Referred,0
+459,69,Female,Diabetes,3,1,81.4,99.3,20.7,Referred,0
+460,33,Female,Asthma,3,2,41.1,113.0,29.9,Referred,0
+461,86,Female,Kidney Disease,10,1,148.9,123.8,19.9,Self-discharge,1
+462,29,Male,Diabetes,6,5,190.9,143.5,20.5,Referred,1
+463,42,Female,Diabetes,13,3,128.9,114.7,31.3,Home,1
+464,69,Male,Heart Disease,12,1,128.7,104.4,34.5,Home,1
+465,70,Female,Kidney Disease,3,1,110.7,142.5,26.6,Referred,0
+466,40,Female,Hypertension,13,0,66.2,112.4,20.9,Referred,0
+467,33,Male,Asthma,2,1,76.5,93.8,23.5,Self-discharge,0
+468,74,Female,Hypertension,8,0,110.5,122.0,32.0,Self-discharge,0
+469,56,Female,Kidney Disease,5,4,104.7,115.1,27.6,Self-discharge,0
+470,70,Female,Diabetes,1,5,116.5,154.5,26.5,Referred,1
+471,59,Male,Diabetes,3,0,144.9,127.1,28.6,Self-discharge,0
+472,75,Female,Kidney Disease,10,3,102.5,117.8,26.8,Self-discharge,1
+473,56,Male,Diabetes,8,5,145.5,106.1,34.7,Home,1
+474,31,Female,Diabetes,4,0,102.7,125.0,23.3,Self-discharge,0
+475,22,Male,Diabetes,14,5,151.1,141.9,22.7,Home,1
+476,52,Male,Asthma,7,5,122.6,124.7,20.1,Home,0
+477,35,Female,Asthma,10,5,106.9,107.3,24.3,Self-discharge,0
+478,26,Female,Heart Disease,12,4,122.1,128.1,21.5,Home,1
+479,75,Male,Hypertension,14,3,111.2,119.3,28.1,Referred,1
+480,34,Male,Kidney Disease,14,2,123.4,126.7,27.1,Referred,0
+481,24,Female,Kidney Disease,2,2,142.7,114.7,21.6,Self-discharge,0
+482,63,Male,Kidney Disease,7,0,117.4,114.3,29.9,Referred,0
+483,30,Female,Heart Disease,5,5,108.9,113.7,34.6,Home,0
+484,57,Female,Asthma,5,0,86.3,134.1,28.8,Referred,0
+485,59,Female,Heart Disease,6,4,137.4,114.5,14.3,Self-discharge,0
+486,26,Female,Kidney Disease,13,4,130.4,113.1,36.9,Self-discharge,1
+487,67,Male,Hypertension,9,1,84.5,105.9,30.7,Home,0
+488,44,Female,Diabetes,14,4,145.1,126.8,36.8,Self-discharge,1
+489,83,Male,Asthma,6,1,84.1,124.7,32.5,Referred,0
+490,22,Female,Asthma,12,3,150.9,113.3,33.5,Self-discharge,1
+491,46,Male,Heart Disease,13,0,140.6,109.4,28.0,Home,1
+492,54,Female,Asthma,14,3,132.6,148.1,25.7,Self-discharge,1
+493,55,Male,Kidney Disease,8,4,108.7,91.8,28.9,Referred,0
+494,25,Male,Kidney Disease,7,3,137.3,127.4,23.5,Home,0
+495,82,Female,Heart Disease,9,3,152.3,139.4,29.2,Referred,1
+496,34,Female,Kidney Disease,4,3,137.8,69.2,13.9,Home,0
+497,88,Female,Hypertension,2,4,99.9,131.9,27.2,Self-discharge,1
+498,62,Female,Heart Disease,7,5,128.0,116.7,33.7,Home,0
+499,21,Male,Hypertension,6,3,154.0,123.8,27.5,Home,1
+500,53,Female,Diabetes,1,1,186.0,115.2,35.6,Self-discharge,0
